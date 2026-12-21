@@ -24,10 +24,10 @@ These short-notes PDFs capture the daily commands, troubleshooting fixes, and be
 
 | Topic | Cheat Sheet | What's Inside |
 | :--- | :--- | :--- |
-| **Maven & Gradle (Spring Boot)** | [maven_gradle_spring_boot_notes.pdf](./docs/maven_gradle_spring_boot_notes.pdf) | Side-by-side daily workflow, local & CI/CD commands, OCI image builds, and DevOps habits |
-| **Git & Troubleshooting** | [git_daily_troubleshooting_notes.pdf](./docs/git_daily_troubleshooting_notes.pdf) | Daily Git commands, fixes for common issues (amend, revert, reflog, bisect), and 5-min start-of-day routine |
-| **Docker & Kubernetes** | [docker_k8s_daily_notes.pdf](./docs/docker_k8s_daily_notes.pdf) | Daily Docker & `kubectl` commands, fixes for `CrashLoopBackOff`, `OOMKilled`, `ImagePullBackOff`, and K8s best practices |
-| **Terminal Shortcuts** | [terminal_shortcuts_notes.pdf](./docs/terminal_shortcuts_notes.pdf) | Universal Bash/Zsh/Readline keyboard shortcuts for fast navigation, editing, history search, and process control |
+| **Maven & Gradle (Spring Boot)** | [maven-and-gradle.pdf](./docs/maven-and-gradle.pdf) | Side-by-side daily workflow, local & CI/CD commands, OCI image builds, and DevOps habits |
+| **Git & Troubleshooting** | [git-daily-used.pdf](./docs/git-daily-used.pdf) | Daily Git commands, fixes for common issues (amend, revert, reflog, bisect), and 5-min start-of-day routine |
+| **Docker & Kubernetes** | [docker-kubernets.pdf](./docs/docker-kubernets.pdf) | Daily Docker & `kubectl` commands, fixes for `CrashLoopBackOff`, `OOMKilled`, `ImagePullBackOff`, and K8s best practices |
+| **Terminal Shortcuts** | [terminal-shortcuts.pdf](./docs/terminal-shortcuts.pdf) | Universal Bash/Zsh/Readline keyboard shortcuts for fast navigation, editing, history search, and process control |
 
 ---
 
