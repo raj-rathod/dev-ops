@@ -25,6 +25,7 @@ These short-notes PDFs capture the daily commands, troubleshooting fixes, and be
 | Topic | Cheat Sheet | What's Inside |
 | :--- | :--- | :--- |
 | **Maven & Gradle (Spring Boot)** | [maven-and-gradle.pdf](./docs/maven-and-gradle.pdf) | Side-by-side daily workflow, local & CI/CD commands, OCI image builds, and DevOps habits |
+| **Node.js, Angular, React & Express** | [nodejs_frameworks_daily_notes.pdf](./docs/nodejs.pdf) | `npm`/`pnpm`/`yarn` CI installs, Angular CLI, React (Vite/Next.js), Express, PM2, and quick troubleshooting |
 | **Git & Troubleshooting** | [git-daily-used.pdf](./docs/git-daily-used.pdf) | Daily Git commands, fixes for common issues (amend, revert, reflog, bisect), and 5-min start-of-day routine |
 | **Docker & Kubernetes** | [docker-kubernets.pdf](./docs/docker-kubernets.pdf) | Daily Docker & `kubectl` commands, fixes for `CrashLoopBackOff`, `OOMKilled`, `ImagePullBackOff`, and K8s best practices |
 | **Terminal Shortcuts** | [terminal-shortcuts.pdf](./docs/terminal-shortcuts.pdf) | Universal Bash/Zsh/Readline keyboard shortcuts for fast navigation, editing, history search, and process control |
