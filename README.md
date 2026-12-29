@@ -29,6 +29,7 @@ These short-notes PDFs capture the daily commands, troubleshooting fixes, and be
 | **Git & Troubleshooting** | [git-daily-used.pdf](./docs/git-daily-used.pdf) | Daily Git commands, fixes for common issues (amend, revert, reflog, bisect), and 5-min start-of-day routine |
 | **Docker & Kubernetes** | [docker-kubernets.pdf](./docs/docker-kubernets.pdf) | Daily Docker & `kubectl` commands, fixes for `CrashLoopBackOff`, `OOMKilled`, `ImagePullBackOff`, and K8s best practices |
 | **Terminal Shortcuts** | [terminal-shortcuts.pdf](./docs/terminal-shortcuts.pdf) | Universal Bash/Zsh/Readline keyboard shortcuts for fast navigation, editing, history search, and process control |
+| **Bash Scripting** | [bash_script.pdf](./docs/bash_script.pdf) | Bash script structure, variables, functions, conditionals, loops, text processing, and automation examples |
 
 ---
 
