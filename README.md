@@ -38,66 +38,13 @@ These short-notes PDFs capture the daily commands, troubleshooting fixes, and be
 
 Follow the [Linux to DevOps Notebook](./docs/Linux_DevOps_Notebook.pdf) one day at a time. Practise the commands in a disposable VM, record the output or lab evidence, and update the tracker after each day.
 
-| Phase | Days | Focus | Status |
-| :--- | :---: | :--- | :--- |
-| 1. Foundations | 1–10 | Terminal, files, permissions, users, packages, processes, systemd | ⬜ Not started |
-| 2. Sysadmin Core | 11–22 | Storage, backup, scheduling, networking, SSH, firewalls, Bash | ⬜ Not started |
-| 3. Servers & Security | 23–32 | Web servers, TLS, databases, access control, hardening, recovery | ⬜ Not started |
-| 4. DevOps | 33–45 | Git, Docker, Compose, Ansible, CI/CD, Terraform, Kubernetes, monitoring | ⬜ Not started |
+| Phase | Days | Focus |
+| :--- | :---: | :--- | 
+| 1. Foundations | 1–10 | Terminal, files, permissions, users, packages, processes, systemd |
+| 2. Sysadmin Core | 11–22 | Storage, backup, scheduling, networking, SSH, firewalls, Bash |
+| 3. Servers & Security | 23–32 | Web servers, TLS, databases, access control, hardening, recovery |
+| 4. DevOps | 33–45 | Git, Docker, Compose, Ansible, CI/CD, Terraform, Kubernetes, monitoring |
 
-### 45-Day Checklist
-
-- [ ] Day 01 — Terminal and navigation
-- [ ] Day 02 — Files and directories
-- [ ] Day 03 — Permissions and ownership
-- [ ] Day 04 — Viewing, searching, finding
-- [ ] Day 05 — Pipes, redirection, text processing
-- [ ] Day 06 — Users, groups, sudo
-- [ ] Day 07 — Packages
-- [ ] Day 08 — Processes and jobs
-- [ ] Day 09 — systemd and logs
-- [ ] Day 10 — Phase 1 review and Mini Project 1
-- [ ] Day 11 — Disks and filesystems
-- [ ] Day 12 — Partitioning and LVM
-- [ ] Day 13 — Archives and backups
-- [ ] Day 14 — cron, at, systemd timers
-- [ ] Day 15 — Networking basics
-- [ ] Day 16 — Network troubleshooting
-- [ ] Day 17 — SSH
-- [ ] Day 18 — Firewalls
-- [ ] Day 19 — Logs and monitoring
-- [ ] Day 20 — Bash scripting I
-- [ ] Day 21 — Bash scripting II
-- [ ] Day 22 — Mini Project 2: automated backup
-- [ ] Day 23 — Web servers
-- [ ] Day 24 — HTTPS and TLS
-- [ ] Day 25 — Databases for admins
-- [ ] Day 26 — Advanced access control
-- [ ] Day 27 — Security hardening
-- [ ] Day 28 — Boot and recovery
-- [ ] Day 29 — Performance and troubleshooting
-- [ ] Day 30 — Storage and sharing
-- [ ] Day 31 — Core network services
-- [ ] Day 32 — Mini Project 3: secure web server
-- [ ] Day 33 — Git
-- [ ] Day 34 — Docker basics
-- [ ] Day 35 — Dockerfiles, volumes, networks
-- [ ] Day 36 — Docker Compose
-- [ ] Day 37 — Ansible basics
-- [ ] Day 38 — Playbooks and roles
-- [ ] Day 39 — CI/CD
-- [ ] Day 40 — Cloud and Terraform
-- [ ] Day 41 — Kubernetes
-- [ ] Day 42 — Monitoring and alerting
-- [ ] Day 43 — Logging and operations
-- [ ] Day 44 — Capstone build
-- [ ] Day 45 — Finish, review, career
-
-### Progress Log
-
-| Date | Days Completed | Mini-Project / Hands-on Evidence | Next Step |
-| :--- | :---: | :--- | :--- |
-| | | | |
 
 ---
 
